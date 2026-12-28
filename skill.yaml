@@ -1,0 +1,5 @@
+name: "rayyan_voice"
+title: "Rayyan Voice"
+description: "用用户的文风（自嘲第一人称、单核心隐喻、白描收尾）写散文短篇；用户说按我的风格写或模仿我的文风时用。"
+category: "Work and knowledge"
+include_in_prompt: true
